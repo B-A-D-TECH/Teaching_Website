@@ -1,0 +1,92 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "site"
+    label: "Contenus du site"
+    files:
+      - name: "settings"
+        label: "Coordonnées et réseaux"
+        file: "content/settings.json"
+        fields:
+          - { name: "teacherName", label: "Nom affiché", widget: "string" }
+          - { name: "profilePhoto", label: "Photo de profil", widget: "image", required: false }
+          - { name: "whatsappNumber", label: "WhatsApp (format international, sans + ni espaces)", widget: "string", hint: "Exemple Maroc : 2126XXXXXXXX" }
+          - { name: "whatsappMessage", label: "Message WhatsApp prérempli", widget: "string" }
+          - { name: "email", label: "Adresse e-mail", widget: "string" }
+          - { name: "neighborhoods", label: "Quartiers desservis", widget: "string" }
+          - { name: "youtubeChannel", label: "Lien de la chaîne YouTube", widget: "string", required: false }
+          - { name: "podcastPlatform", label: "Lien de la page podcast", widget: "string", required: false }
+          - { name: "instagram", label: "Lien Instagram", widget: "string", required: false }
+          - { name: "tiktok", label: "Lien TikTok", widget: "string", required: false }
+          - { name: "linkedin", label: "Lien LinkedIn", widget: "string", required: false }
+          - name: "plans"
+            label: "Formules de cours"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.price}}"
+            fields:
+              - { name: "title", label: "Nom de la formule", widget: "string" }
+              - { name: "description", label: "Description", widget: "text" }
+              - { name: "price", label: "Tarif", widget: "string" }
+              - { name: "duration", label: "Durée", widget: "string" }
+              - { name: "frequency", label: "Fréquence / horaires", widget: "string" }
+              - { name: "modality", label: "Lieu ou modalité", widget: "string" }
+              - { name: "published", label: "Afficher sur le site", widget: "boolean", default: true }
+      - name: "blog"
+        label: "Articles du blog"
+        file: "content/blog.json"
+        fields:
+          - name: "articles"
+            label: "Articles"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - { name: "slug", label: "Identifiant URL (sans espaces)", widget: "string", hint: "Utilisez des minuscules et des tirets, ex. apprendre-le-francais" }
+              - { name: "title", label: "Titre", widget: "string" }
+              - { name: "date", label: "Date de publication", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+              - { name: "category", label: "Catégorie", widget: "select", options: ["Français", "Anglais", "Méthode"] }
+              - { name: "excerpt", label: "Résumé", widget: "text" }
+              - { name: "body", label: "Contenu de l’article", widget: "text" }
+              - { name: "published", label: "Publié sur le site", widget: "boolean", default: false }
+      - name: "testimonials"
+        label: "Avis d’élèves"
+        file: "content/testimonials.json"
+        fields:
+          - name: "testimonials"
+            label: "Témoignages"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { name: "quote", label: "Témoignage", widget: "text" }
+              - { name: "name", label: "Nom ou prénom affiché", widget: "string" }
+              - { name: "published", label: "Publié avec autorisation", widget: "boolean", default: false }
+      - name: "library"
+        label: "Vidéos et podcasts"
+        file: "content/library.json"
+        fields:
+          - name: "videos"
+            label: "Vidéos YouTube"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: "title", label: "Titre", widget: "string" }
+              - { name: "description", label: "Description", widget: "text" }
+              - { name: "category", label: "Thème ou langue", widget: "string" }
+              - { name: "youtubeId", label: "Identifiant vidéo YouTube", widget: "string", hint: "Dans l’URL youtube.com/watch?v=IDENTIFIANT" }
+              - { name: "published", label: "Publié sur le site", widget: "boolean", default: false }
+          - name: "podcasts"
+            label: "Épisodes de podcast"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: "title", label: "Titre", widget: "string" }
+              - { name: "description", label: "Description", widget: "text" }
+              - { name: "language", label: "Langue", widget: "string" }
+              - { name: "duration", label: "Durée", widget: "string" }
+              - { name: "audioUrl", label: "Lien du fichier audio (MP3)", widget: "string", required: false }
+              - { name: "episodeUrl", label: "Lien externe de l’épisode", widget: "string", required: false }
+              - { name: "published", label: "Publié sur le site", widget: "boolean", default: false }

@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "slug": "apprendre-le-francais-au-quotidien",
+      "title": "Apprendre le français au quotidien : commencer simplement",
+      "date": "2026-12-28",
+      "category": "Français",
+      "excerpt": "Quelques habitudes accessibles pour pratiquer le français même quand on débute.",
+      "body": "Apprendre une langue ne demande pas forcément de longues heures d’étude. Une pratique courte et régulière aide à mémoriser les mots et à prendre confiance.\n\nChoisissez chaque jour quelques mots utiles à votre vie : les salutations, les nombres ou les expressions que vous entendez souvent. Écrivez un exemple avec chaque mot, puis dites-le à voix haute.\n\nÉcoutez aussi du français adapté à votre niveau. Réécouter un court extrait et répéter une phrase peut améliorer progressivement la compréhension et la prononciation.\n\nL’important est d’avancer à votre rythme et d’oser pratiquer. Les erreurs font partie de l’apprentissage.",
+      "published": true
+    },
+    {
+      "slug": "premieres-phrases-en-anglais",
+      "title": "Les premières phrases pour se présenter en anglais",
+      "date": "2026-12-28",
+      "category": "Anglais",
+      "excerpt": "Un petit modèle pour dire son nom, son origine et ses centres d’intérêt en anglais.",
+      "body": "Pour commencer une conversation en anglais, vous pouvez apprendre quelques phrases courtes et les adapter à votre situation.\n\n“Hello, my name is …” signifie “Bonjour, je m’appelle …”. Pour parler de votre ville, dites “I live in …”. Vous pouvez ajouter “I like …” pour exprimer une activité que vous aimez.\n\nLisez ces phrases à voix haute, remplacez les exemples par vos propres informations et répétez-les jusqu’à ce qu’elles deviennent naturelles.\n\nVous n’avez pas besoin de tout dire parfaitement au début. Une phrase simple est déjà un excellent premier pas.",
+      "published": true
+    }
+  ]
+}

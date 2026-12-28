@@ -1,0 +1,42 @@
+{
+  "teacherName": "Badra Aliou Diarra",
+  "profilePhoto": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=85",
+  "whatsappNumber": "212715589729",
+  "whatsappMessage": "Bonjour Badra, je souhaite des informations sur vos cours.",
+  "email": "chill_prof@icloud.com",
+  "neighborhoods": "à compléter",
+  "youtubeChannel": "",
+  "podcastPlatform": "",
+  "instagram": "https://www.instagram.com/teach_prof.fr/",
+  "tiktok": "",
+  "linkedin": "",
+  "plans": [
+    {
+      "title": "Cours individuel",
+      "description": "Une séance entièrement personnalisée, en ligne ou en présentiel à Casablanca.",
+      "price": "Tarif à compléter",
+      "duration": "Durée à préciser",
+      "frequency": "Sur rendez-vous",
+      "modality": "En ligne ou en présentiel",
+      "published": true
+    },
+    {
+      "title": "Cours en groupe",
+      "description": "Apprendre ensemble dans une petite équipe motivée, avec des exercices interactifs.",
+      "price": "Tarif à compléter",
+      "duration": "Durée à préciser",
+      "frequency": "Fréquence à définir",
+      "modality": "Nombre d’élèves à préciser",
+      "published": true
+    },
+    {
+      "title": "Soutien scolaire",
+      "description": "Accompagnement adapté aux élèves du primaire et du collège pour consolider leurs bases.",
+      "price": "Tarif à compléter",
+      "duration": "Durée à préciser",
+      "frequency": "Sur rendez-vous",
+      "modality": "En ligne ou à Casablanca",
+      "published": true
+    }
+  ]
+}
